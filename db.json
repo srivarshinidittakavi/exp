@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "1768920687733",
+      "name": "abc",
+      "email": "abc@gmail.com"
+    }
+  ],
+  "todos": [
+    {
+      "id": "1768921136156",
+      "title": "Learn_Express",
+      "completed": false
+    }
+  ]
+}
